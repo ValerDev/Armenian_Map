@@ -1,0 +1,121 @@
+ .label {
+   font-family: Inter, Arial, sans-serif;
+   font-weight: 600
+ }
+
+ :root {
+   --accent: #0b76ff;
+   --accent-dark: #085ec3;
+   --region: #e6eefc;
+   --region-hover: #cfe6ff
+ }
+
+ body {
+   font-family: Inter, system-ui, Arial;
+   margin: 0;
+   background: #0f1720;
+   color: #e6eefc;
+   display: flex;
+   min-height: 100vh;
+   align-items: center;
+   justify-content: center
+ }
+
+ .wrap {
+   width: 940px;
+   height: 650px;
+   max-width: 95%;
+   background: #0b1220;
+   padding: 18px;
+   border-radius: 12px;
+   box-shadow: 0 6px 30px rgba(2, 6, 23, .7);
+   display: flex;
+   gap: 18px
+ }
+
+ .map-box {
+   flex: 1;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 650px;
+ }
+
+ svg {
+   width: 600px;
+   height: 650px;
+   background: linear-gradient(180deg, #071025 0%, #071223 100%);
+   border-radius: 8px;
+   padding: 10px
+ }
+
+ .region {
+   fill: var(--region);
+   stroke: #0b2340;
+   stroke-width: 1;
+   transition: fill .15s, transform .12s
+ }
+
+ .region:hover {
+   fill: var(--region-hover);
+   transform: scale(1.01);
+   cursor: pointer
+ }
+
+ .region.active {
+   fill: var(--accent);
+ }
+
+ .region-label {
+   font-size: 11px;
+   pointer-events: none;
+   fill: #021428
+ }
+
+ .tooltip {
+   position: fixed;
+   pointer-events: none;
+   padding: 6px 8px;
+   background: #001427;
+   border: 1px solid rgba(11, 118, 255, .15);
+   color: #dff1ff;
+   border-radius: 6px;
+   font-size: 13px;
+   transform: translate(-50%, -120%);
+   white-space: nowrap
+ }
+
+ .sidebar {
+   width: 260px
+ }
+
+ .sidebar h3 {
+   margin: 6px 0 10px 0;
+   font-size: 16px
+ }
+
+ .list {
+   background: #071428;
+   padding: 10px;
+   border-radius: 8px;
+   max-height: 520px;
+   overflow: auto
+ }
+
+ .list button {
+   display: block;
+   width: 100%;
+   text-align: left;
+   padding: 8px 10px;
+   background: transparent;
+   border: none;
+   color: var(--region);
+   margin-bottom: 6px;
+   border-radius: 6px
+ }
+
+ .list button:hover {
+   background: rgba(255, 255, 255, 0.02);
+   color: var(--accent);
+   cursor: pointer
+ }
